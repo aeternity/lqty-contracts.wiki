@@ -1,6 +1,7 @@
 Total tests: 924 - Completed tests: 357
+----
 Percentage of completed tests: 39%
-
+----
 
 NOTE: In superhero-loan there are some tests over the oracle so we assume PriceFeedTest.js as completed
 
