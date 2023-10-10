@@ -1,4 +1,4 @@
-Total tests: 924 - Complete tests: 357
+Total tests: 924 - Completed tests: 357
 Percentage of complete tests: 39%
 
 
